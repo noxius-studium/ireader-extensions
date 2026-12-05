@@ -1,15 +1,15 @@
 [
   {
-    "pkg": "ireader.writingclassdl.en",
-    "apk": "ireader-en-writingclass-v2.2.apk",
-    "name": "Writingclass",
-    "id": 1265734245727679458,
+    "pkg": "ireader.moonlitnovels.en",
+    "apk": "ireader-en-moonlitnovels-v2.1.apk",
+    "name": "MoonlitNovels",
+    "id": 901037031332015131,
     "lang": "en",
-    "code": 2,
-    "version": "2.2",
-    "description": "Read novels from Writingclass",
+    "code": 1,
+    "version": "2.1",
+    "description": "MoonlitNovels reader",
     "nsfw": false,
     "sourceDir": "main",
-    "assetsDir": "en/writingclass/main/assets"
+    "assetsDir": "en/moonlitnovels/main/assets"
   }
 ]
