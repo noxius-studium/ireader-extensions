@@ -1,0 +1,15 @@
+[
+  {
+    "pkg": "ireader.writingclass.en",
+    "apk": "ireader-en-writingclass-v2.1.apk",
+    "name": "Writingclass",
+    "id": 3206299727685417950,
+    "lang": "en",
+    "code": 1,
+    "version": "2.1",
+    "description": "Read novels from Writingclass",
+    "nsfw": false,
+    "sourceDir": "main",
+    "assetsDir": "en/writingclass/main/assets"
+  }
+]
