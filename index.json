@@ -1,12 +1,12 @@
 [
   {
     "pkg": "ireader.moonlitnovels.en",
-    "apk": "ireader-en-moonlitnovels-v2.1.apk",
+    "apk": "ireader-en-moonlitnovels-v2.2.apk",
     "name": "MoonlitNovels",
     "id": 901037031332015131,
     "lang": "en",
-    "code": 1,
-    "version": "2.1",
+    "code": 2,
+    "version": "2.2",
     "description": "MoonlitNovels reader",
     "nsfw": false,
     "sourceDir": "main",
